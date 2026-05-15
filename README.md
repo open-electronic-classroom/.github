@@ -1,1 +1,1 @@
-# .github
+# open-electronic-classroom
